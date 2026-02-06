@@ -1,0 +1,69 @@
+/* src/index.css
+   Global base only (không để CSS riêng của Map ở đây)
+*/
+
+/* 1) Basic reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+}
+
+/* 2) Typography / base */
+:root {
+    font-family:
+        system-ui,
+        -apple-system,
+        Segoe UI,
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    display: block;
+    min-width: 320px;
+    min-height: 100vh;
+
+    /* nền mặc định, tuỳ bạn */
+    background: #0b0f14;
+    color: #111827;
+}
+
+/* 3) Links & buttons */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 4) Media */
+img,
+svg,
+video,
+canvas {
+    display: block;
+    max-width: 100%;
+}

@@ -1,0 +1,17 @@
+/* src/styles/main.scss */
+
+/* 1. Normalize (reset chuẩn trình duyệt) */
+@import 'normalize.css';
+
+/* 2. Variables & mixins (phải đứng sớm) */
+@import './variable';
+@import './mixin';
+
+/* 3. Reset custom của bạn */
+@import './reset';
+
+/* 4. Global styles (body, a, typography, layout chung) */
+@import './global';
+
+/* 5. Third-party global (Leaflet BẮT BUỘC global) */
+@import './leaflet';

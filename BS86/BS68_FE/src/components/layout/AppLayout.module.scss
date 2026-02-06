@@ -1,0 +1,12 @@
+.shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    min-height: 0; /* QUAN TRỌNG để child 100% hoạt động đúng */
+    position: relative;
+    padding-bottom: 84px;
+}
